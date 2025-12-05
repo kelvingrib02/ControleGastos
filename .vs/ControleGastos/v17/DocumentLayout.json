@@ -3,24 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.webapps\\controllers\\transacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.webapps\\controllers\\transacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.webapps\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.webapps\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.webapps\\controllers\\transacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.webapps\\controllers\\transacaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.business\\models\\transacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.business\\models\\transacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.webapps\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.webapps\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.infra\\migrations\\20251205023336_createtablereceita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.infra\\migrations\\20251205023336_createtablereceita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.infra\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.infra\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.business\\models\\receita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.business\\models\\receita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|c:\\users\\55129\\documents\\projetos\\controlegastos\\controlegastos.webapps\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08E098B0-8066-4797-95EF-EB22AA2CBC06}|ControleGastos.csproj|solutionrelative:controlegastos.webapps\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -43,66 +51,92 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Transacao.cs",
-              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Business\\Models\\Transacao.cs",
-              "RelativeDocumentMoniker": "ControleGastos.Business\\Models\\Transacao.cs",
-              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Business\\Models\\Transacao.cs",
-              "RelativeToolTip": "ControleGastos.Business\\Models\\Transacao.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAARAAAA",
+              "Title": "20251205023336_createTableReceita.cs",
+              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Infra\\Migrations\\20251205023336_createTableReceita.cs",
+              "RelativeDocumentMoniker": "ControleGastos.Infra\\Migrations\\20251205023336_createTableReceita.cs",
+              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Infra\\Migrations\\20251205023336_createTableReceita.cs",
+              "RelativeToolTip": "ControleGastos.Infra\\Migrations\\20251205023336_createTableReceita.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAFAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T02:03:39.871Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
-              "RelativeDocumentMoniker": "ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
-              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
-              "RelativeToolTip": "ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
-              "ViewState": "AQIAAFoAAAAAAAAAAAAAAHAAAAAlAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-10T02:02:48.691Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "TransacaoController.cs",
-              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
-              "RelativeDocumentMoniker": "ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
-              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
-              "RelativeToolTip": "ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAAQAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T02:02:43.416Z",
+              "WhenOpened": "2025-12-05T02:33:36.339Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "DashBoardController.cs",
-              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\DashBoardController.cs",
-              "RelativeDocumentMoniker": "ControleGastos.WebApps\\Controllers\\DashBoardController.cs",
-              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\DashBoardController.cs",
-              "RelativeToolTip": "ControleGastos.WebApps\\Controllers\\DashBoardController.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAJAAAA",
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Infra\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ControleGastos.Infra\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Infra\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ControleGastos.Infra\\Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T02:02:15.998Z",
+              "WhenOpened": "2025-12-05T02:32:56.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Receita.cs",
+              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Business\\Models\\Receita.cs",
+              "RelativeDocumentMoniker": "ControleGastos.Business\\Models\\Receita.cs",
+              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Business\\Models\\Receita.cs",
+              "RelativeToolTip": "ControleGastos.Business\\Models\\Receita.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:32:03.3Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Title": "Transacao.cs",
+              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Business\\Models\\Transacao.cs",
+              "RelativeDocumentMoniker": "ControleGastos.Business\\Models\\Transacao.cs",
+              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.Business\\Models\\Transacao.cs",
+              "RelativeToolTip": "ControleGastos.Business\\Models\\Transacao.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAIAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-10T02:02:03.903Z",
+              "WhenOpened": "2025-12-05T02:29:12.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TransacaoController.cs",
+              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
+              "RelativeDocumentMoniker": "ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
+              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
+              "RelativeToolTip": "ControleGastos.WebApps\\Controllers\\TransacaoController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADEAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:27:48.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
+              "RelativeDocumentMoniker": "ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
+              "RelativeToolTip": "ControleGastos.WebApps\\Views\\DashBoard\\Index.cshtml",
+              "ViewState": "AQIAAHAAAAAAAAAAAAAuwMsAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-05T02:23:25.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ControleGastos.WebApps\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\55129\\Documents\\Projetos\\ControleGastos\\ControleGastos.WebApps\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ControleGastos.WebApps\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:14:53.011Z",
               "EditorCaption": ""
             }
           ]

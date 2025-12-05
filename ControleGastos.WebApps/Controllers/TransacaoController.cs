@@ -36,5 +36,29 @@ namespace ControleGastos.ControleGastos.WebApps.Controllers
             }
             return BadRequest();
         }
+
+        [HttpPost]
+        public IActionResult RegistrarReceita([FromBody] Receita tr)
+        {
+            if (tr != null)
+            {
+                var receita = new Receita
+                {
+                    Descricao = tr.Descricao,
+                    Valor = tr.Valor,
+                    Tipo = tr.Tipo,
+                    OrigemReceita = tr.OrigemReceita,
+                    CategoriaId = tr.CategoriaId,
+                    Data = DateTime.Now,
+                    UserId = tr.UserId
+                };
+
+                _context.Receita.Add(receita);
+                _context.SaveChanges();
+
+                return Ok(new { mensagem = "Receita registrada com sucesso!" });
+            }
+            return BadRequest();
+        }
     }
 }
