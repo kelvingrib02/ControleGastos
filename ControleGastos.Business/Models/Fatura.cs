@@ -1,4 +1,4 @@
-﻿namespace ControleGastos.ControleGastos.Business.Models
+﻿namespace ControleGastos.Business.Models
 {
     public class Fatura
     {
@@ -6,6 +6,6 @@
         public decimal Valor { get; set; }
         public DateTime DataFechamento { get; set; }
         public Guid UserId { get; set; }
-        public User User { get; set; }
+        public User? User { get; set; }
     }
 }

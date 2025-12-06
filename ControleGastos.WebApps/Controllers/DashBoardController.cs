@@ -1,5 +1,5 @@
-﻿using ControleGastos.ControleGastos.Infra.Data;
-using ControleGastos.ControleGastos.Business.Models;
+﻿using ControleGastos.Infra.Data;
+using ControleGastos.Business.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 

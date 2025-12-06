@@ -1,6 +1,6 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using ControleGastos.ControleGastos.Business.Models;
+using ControleGastos.Business.Models;
 
 namespace ControleGastos.WebApps.Controllers;
 

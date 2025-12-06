@@ -1,7 +1,7 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using ControleGastos.ControleGastos.Business.Models;
+using ControleGastos.Business.Models;
 
-namespace ControleGastos.ControleGastos.Infra.Data
+namespace ControleGastos.Infra.Data
 {
     public class AppDbContext : DbContext
     {

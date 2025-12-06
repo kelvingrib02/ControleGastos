@@ -1,9 +1,9 @@
-﻿using ControleGastos.ControleGastos.Business.Models;
-using ControleGastos.ControleGastos.Infra.Data;
+﻿using ControleGastos.Business.Models;
+using ControleGastos.Infra.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace ControleGastos.ControleGastos.WebApps.Controllers
+namespace ControleGastos.WebApps.Controllers
 {
     public class TransacaoController : Controller
     {
@@ -14,9 +14,14 @@ namespace ControleGastos.ControleGastos.WebApps.Controllers
             _context = context;
         }
         [HttpPost]
-        public IActionResult RegistrarGasto([FromBody] Transacao tr)
+        public IActionResult RegistrarGasto([FromBody] Transacao? tr)
         {
-            if (tr != null)
+            if (tr == null || !ModelState.IsValid)
+            {
+                return BadRequest(new { mensagem = "Dados inválidos" });
+            }
+
+            try
             {
                 var transacao = new Transacao
                 {
@@ -34,13 +39,21 @@ namespace ControleGastos.ControleGastos.WebApps.Controllers
 
                 return Ok(new { mensagem = "Transação registrada com sucesso!" });
             }
-            return BadRequest();
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { mensagem = "Erro ao registrar transação", erro = ex.Message });
+            }
         }
 
         [HttpPost]
-        public IActionResult RegistrarReceita([FromBody] Receita tr)
+        public IActionResult RegistrarReceita([FromBody] Receita? tr)
         {
-            if (tr != null)
+            if (tr == null || !ModelState.IsValid)
+            {
+                return BadRequest(new { mensagem = "Dados inválidos" });
+            }
+
+            try
             {
                 var receita = new Receita
                 {
@@ -58,7 +71,10 @@ namespace ControleGastos.ControleGastos.WebApps.Controllers
 
                 return Ok(new { mensagem = "Receita registrada com sucesso!" });
             }
-            return BadRequest();
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { mensagem = "Erro ao registrar receita", erro = ex.Message });
+            }
         }
     }
 }

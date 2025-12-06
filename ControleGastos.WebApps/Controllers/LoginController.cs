@@ -1,5 +1,5 @@
-﻿using ControleGastos.ControleGastos.Infra.Data;
-using ControleGastos.ControleGastos.Business.Models;
+﻿using ControleGastos.Infra.Data;
+using ControleGastos.Business.Models;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ControleGastos.WebApps.Controllers
@@ -19,8 +19,21 @@ namespace ControleGastos.WebApps.Controllers
         }
 
         [HttpPost]
-        public IActionResult Cadastrar([FromForm] string Nome, [FromForm] string UserName, [FromForm] string Senha, [FromForm] string ConfirmarSenha)
+        public IActionResult Cadastrar([FromForm] string? Nome, [FromForm] string? UserName, [FromForm] string? Senha, [FromForm] string? ConfirmarSenha)
         {
+            if (string.IsNullOrWhiteSpace(Nome) || string.IsNullOrWhiteSpace(UserName) || 
+                string.IsNullOrWhiteSpace(Senha) || string.IsNullOrWhiteSpace(ConfirmarSenha))
+            {
+                TempData["Error"] = "Todos os campos são obrigatórios";
+                return RedirectToAction("Index", "Login");
+            }
+
+            if (Senha != ConfirmarSenha)
+            {
+                TempData["Error"] = "As senhas não coincidem";
+                return RedirectToAction("Index", "Login");
+            }
+
             var existe = _context.User.Any(u => u.UserName == UserName);
             if (existe)
             {
@@ -28,43 +41,65 @@ namespace ControleGastos.WebApps.Controllers
                 return RedirectToAction("Index", "Login");
             }
 
-            var senhaCript = BCrypt.Net.BCrypt.HashPassword(Senha);
-
-            var novoUsuario = new User
+            try
             {
-                Nome = Nome,
-                UserName = UserName,
-                SenhaHash = senhaCript,
-                Ativo = true
-            };
+                var senhaCript = BCrypt.Net.BCrypt.HashPassword(Senha);
 
-            _context.User.Add(novoUsuario);
-            _context.SaveChanges();
+                var novoUsuario = new User
+                {
+                    Nome = Nome,
+                    UserName = UserName,
+                    SenhaHash = senhaCript,
+                    Ativo = true
+                };
 
-            TempData["Sucesso"] = "Cadastro realizado com sucesso!";
+                _context.User.Add(novoUsuario);
+                _context.SaveChanges();
 
-            return RedirectToAction("Index", "Login");
+                TempData["Sucesso"] = "Cadastro realizado com sucesso!";
+
+                return RedirectToAction("Index", "Login");
+            }
+            catch (Exception)
+            {
+                TempData["Error"] = "Erro ao cadastrar usuário";
+                return RedirectToAction("Index", "Login");
+            }
         }
 
         [HttpPost]
-        public IActionResult Autenticacao([FromForm] string UserName, [FromForm] string Senha)
+        public IActionResult Autenticacao([FromForm] string? UserName, [FromForm] string? Senha)
         {
-            var usuario = _context.User.FirstOrDefault(u => u.UserName == UserName);
-
-            if (usuario == null || !BCrypt.Net.BCrypt.Verify(Senha, usuario.SenhaHash))
+            if (string.IsNullOrWhiteSpace(UserName) || string.IsNullOrWhiteSpace(Senha))
             {
-                TempData["Error"] = "Usuário ou senha inválidos!";
+                TempData["Error"] = "Usuário e senha são obrigatórios";
                 return RedirectToAction("Index", "Login");
             }
 
-            if (!usuario.Ativo)
+            try
             {
-                TempData["Error"] = "Usuário inativado!";
+                var usuario = _context.User.FirstOrDefault(u => u.UserName == UserName);
+
+                if (usuario == null || !BCrypt.Net.BCrypt.Verify(Senha, usuario.SenhaHash))
+                {
+                    TempData["Error"] = "Usuário ou senha inválidos!";
+                    return RedirectToAction("Index", "Login");
+                }
+
+                if (!usuario.Ativo)
+                {
+                    TempData["Error"] = "Usuário inativado!";
+                    return RedirectToAction("Index", "Login");
+                }
+
+                TempData["Success"] = "Login realizado com sucesso!";
+                return RedirectToAction("Index", "DashBoard");
+            }
+            catch (Exception)
+            {
+                TempData["Error"] = "Erro ao autenticar usuário";
                 return RedirectToAction("Index", "Login");
             }
-
-            TempData["Success"] = "Login realizado com sucesso!";
-            return RedirectToAction("Index", "DashBoard");
         }
     }
 }

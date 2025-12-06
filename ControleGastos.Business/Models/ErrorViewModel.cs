@@ -1,4 +1,4 @@
-namespace ControleGastos.ControleGastos.Business.Models;
+namespace ControleGastos.Business.Models;
 
 public class ErrorViewModel
 {

@@ -1,11 +1,14 @@
-﻿using ControleGastos.ControleGastos.Infra.Data;
+﻿using ControleGastos.Infra.Data;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // ✅ Adicione o DbContext aqui, antes do Build
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") 
+    ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
+    
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer("Server=KELVIN-DESKTOP;Database=ControleGastosDB;Trusted_Connection=True;TrustServerCertificate=True"));
+    options.UseSqlServer(connectionString));
 
 // Outros serviços
 builder.Services.AddControllersWithViews()

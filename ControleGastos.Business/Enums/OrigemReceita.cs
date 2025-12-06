@@ -1,4 +1,4 @@
-﻿namespace ControleGastos.ControleGastos.Business.Enums
+﻿namespace ControleGastos.Business.Enums
 {
     public enum OrigemReceita
     {
