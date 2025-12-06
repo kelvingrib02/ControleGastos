@@ -96,15 +96,15 @@
                     <form id="formGasto">
                         <div class="mb-3">
                             <label for="descricao" class="form-label">Descrição</label>
-                            <input type="text" class="form-control" id="descricao" required>
+                            <input type="text" class="form-control" id="descricaoGasto" required>
                         </div>
                         <div class="mb-3">
                             <label for="valor" class="form-label">Valor</label>
-                            <input type="number" class="form-control" id="valor" required>
+                            <input type="number" class="form-control" id="valorGasto" required>
                         </div>
                         <div class="mb-3">
                             <label for="formaPagamento" class="form-label">Forma de Pagamento</label>
-                            <select class="form-select" id="formaPagamento" required>
+                            <select class="form-select" id="formaPagamentoGasto" required>
                                 <option value="">Selecione</option>
                                 @foreach (var forma in Enum.GetValues(typeof(FormaPagamento)))
                                 {
@@ -133,15 +133,15 @@
                     <form id="formReceita">
                         <div class="mb-3">
                             <label for="descricao" class="form-label">Descrição</label>
-                            <input type="text" class="form-control" id="descricao" required>
+                            <input type="text" class="form-control" id="descricaoReceita" required>
                         </div>
                         <div class="mb-3">
                             <label for="valor" class="form-label">Valor</label>
-                            <input type="number" class="form-control" id="valor" required>
+                            <input type="number" class="form-control" id="valorReceita" required>
                         </div>
                         <div class="mb-3">
                             <label for="origemReceita" class="form-label">Origem</label>
-                            <select class="form-select" id="origemReceita" required>
+                            <select class="form-select" id="origemReceitaReceita" required>
                                 <option value="">Selecione</option>
                                 @foreach (var forma in Enum.GetValues(typeof(OrigemReceita)))
                                 {
@@ -168,12 +168,12 @@
         };
 
         function confirmarGasto() {
-            const valor = parseFloat(document.getElementById("valor").value);
-            const descricao = document.getElementById("descricao").value;
+            const valor = parseFloat(document.getElementById("valorGasto").value);
+            const descricao = document.getElementById("descricaoGasto").value;
             const abaAtiva = document.querySelector('.tab-pane.show.active');
             const abaId = abaAtiva?.id;
             const userId = userMap[abaId];
-            const formaPagamento = parseInt(document.getElementById("formaPagamento").value);
+            const formaPagamento = parseInt(document.getElementById("formaPagamentoGasto").value);
 
             fetch(`/Transacao/RegistrarGasto`, {
                 method: 'POST',
@@ -201,12 +201,12 @@
         }
 
         function confirmarReceita() {
-            const valor = parseFloat(document.getElementById("valor").value);
-            const descricao = document.getElementById("descricao").value;
+            const valor = parseFloat(document.getElementById("valorReceita").value);
+            const descricao = document.getElementById("descricaoReceita").value;
             const abaAtiva = document.querySelector('.tab-pane.show.active');
             const abaId = abaAtiva?.id;
             const userId = userMap[abaId];
-            const origemReceita = parseInt(document.getElementById("origemReceita").value);
+            const origemReceita = parseInt(document.getElementById("origemReceitaReceita").value);
 
             fetch(`/Transacao/RegistrarReceita`, {
                 method: 'POST',
@@ -222,7 +222,7 @@
             })
                 .then(res => {
                     if (res.ok) {
-                        alert("Nova receceita registrada com sucesso!");
+                        alert("Nova receita registrada com sucesso!");
                         document.getElementById("formReceita").reset();
                         const modal = bootstrap.Modal.getInstance(document.getElementById("modalReceita"));
                         modal.hide();
