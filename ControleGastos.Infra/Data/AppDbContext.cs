@@ -7,7 +7,6 @@ namespace ControleGastos.ControleGastos.Infra.Data
     {
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 
-        public DbSet<Categoria> Categoria { get; set; }
         public DbSet<Fatura> Fatura { get; set; }
         public DbSet<Transacao> Transacao { get; set; }
         public DbSet<Receita> Receita { get; set; }

@@ -6,23 +6,27 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace ControleGastos.Migrations
 {
     /// <inheritdoc />
-    public partial class AddBD : Migration
+    public partial class ReiniciandoTUdo : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateTable(
-                name: "Categoria",
+                name: "Receita",
                 columns: table => new
                 {
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
-                    Nome = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    Tipo = table.Column<string>(type: "nvarchar(max)", nullable: false)
+                    Descricao = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    Valor = table.Column<decimal>(type: "decimal(18,2)", nullable: false),
+                    Tipo = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    OrigemReceita = table.Column<int>(type: "int", nullable: false),
+                    Data = table.Column<DateTime>(type: "datetime2", nullable: false),
+                    UserId = table.Column<Guid>(type: "uniqueidentifier", nullable: false)
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_Categoria", x => x.Id);
+                    table.PrimaryKey("PK_Receita", x => x.Id);
                 });
 
             migrationBuilder.CreateTable(
@@ -31,9 +35,9 @@ namespace ControleGastos.Migrations
                 {
                     Id = table.Column<Guid>(type: "uniqueidentifier", nullable: false),
                     Nome = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    Email = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    UserName = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     SenhaHash = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    Role = table.Column<string>(type: "nvarchar(max)", nullable: false)
+                    Ativo = table.Column<bool>(type: "bit", nullable: false)
                 },
                 constraints: table =>
                 {
@@ -70,20 +74,13 @@ namespace ControleGastos.Migrations
                     Descricao = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Valor = table.Column<decimal>(type: "decimal(18,2)", nullable: false),
                     Tipo = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    FormaPagamento = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    FormaPagamento = table.Column<int>(type: "int", nullable: false),
                     Data = table.Column<DateTime>(type: "datetime2", nullable: false),
-                    CategoriaId = table.Column<int>(type: "int", nullable: false),
                     UserId = table.Column<Guid>(type: "uniqueidentifier", nullable: false)
                 },
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Transacao", x => x.Id);
-                    table.ForeignKey(
-                        name: "FK_Transacao_Categoria_CategoriaId",
-                        column: x => x.CategoriaId,
-                        principalTable: "Categoria",
-                        principalColumn: "Id",
-                        onDelete: ReferentialAction.Cascade);
                     table.ForeignKey(
                         name: "FK_Transacao_User_UserId",
                         column: x => x.UserId,
@@ -98,11 +95,6 @@ namespace ControleGastos.Migrations
                 column: "UserId");
 
             migrationBuilder.CreateIndex(
-                name: "IX_Transacao_CategoriaId",
-                table: "Transacao",
-                column: "CategoriaId");
-
-            migrationBuilder.CreateIndex(
                 name: "IX_Transacao_UserId",
                 table: "Transacao",
                 column: "UserId");
@@ -115,10 +107,10 @@ namespace ControleGastos.Migrations
                 name: "Fatura");
 
             migrationBuilder.DropTable(
-                name: "Transacao");
+                name: "Receita");
 
             migrationBuilder.DropTable(
-                name: "Categoria");
+                name: "Transacao");
 
             migrationBuilder.DropTable(
                 name: "User");

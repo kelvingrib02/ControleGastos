@@ -24,7 +24,6 @@ namespace ControleGastos.ControleGastos.WebApps.Controllers
                     Valor = tr.Valor,
                     Tipo = tr.Tipo,
                     FormaPagamento = tr.FormaPagamento,
-                    CategoriaId = tr.CategoriaId,
                     Data = DateTime.Now,
                     UserId = tr.UserId
                 };
@@ -48,7 +47,6 @@ namespace ControleGastos.ControleGastos.WebApps.Controllers
                     Valor = tr.Valor,
                     Tipo = tr.Tipo,
                     OrigemReceita = tr.OrigemReceita,
-                    CategoriaId = tr.CategoriaId,
                     Data = DateTime.Now,
                     UserId = tr.UserId
                 };

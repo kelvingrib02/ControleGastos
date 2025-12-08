@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace ControleGastos.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250908051642_RenameLoginToUsername")]
-    partial class RenameLoginToUsername
+    [Migration("20251208024440_ReiniciandoTUdo")]
+    partial class ReiniciandoTUdo
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -24,27 +24,6 @@ namespace ControleGastos.Migrations
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
-
-            modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.Categoria", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<string>("Nome")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Tipo")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("Categoria");
-                });
 
             modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.Fatura", b =>
                 {
@@ -70,16 +49,13 @@ namespace ControleGastos.Migrations
                     b.ToTable("Fatura");
                 });
 
-            modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.Transacao", b =>
+            modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.Receita", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
-
-                    b.Property<int>("CategoriaId")
-                        .HasColumnType("int");
 
                     b.Property<DateTime>("Data")
                         .HasColumnType("datetime2");
@@ -88,9 +64,8 @@ namespace ControleGastos.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("FormaPagamento")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                    b.Property<int>("OrigemReceita")
+                        .HasColumnType("int");
 
                     b.Property<string>("Tipo")
                         .IsRequired()
@@ -104,7 +79,38 @@ namespace ControleGastos.Migrations
 
                     b.HasKey("Id");
 
-                    b.HasIndex("CategoriaId");
+                    b.ToTable("Receita");
+                });
+
+            modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.Transacao", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("Data")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Descricao")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("FormaPagamento")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Tipo")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<decimal>("Valor")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.HasKey("Id");
 
                     b.HasIndex("UserId");
 
@@ -150,26 +156,11 @@ namespace ControleGastos.Migrations
 
             modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.Transacao", b =>
                 {
-                    b.HasOne("ControleGastos.ControleGastos.Business.Models.Categoria", "Categoria")
-                        .WithMany("Transacoes")
-                        .HasForeignKey("CategoriaId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
-
-                    b.HasOne("ControleGastos.ControleGastos.Business.Models.User", "User")
+                    b.HasOne("ControleGastos.ControleGastos.Business.Models.User", null)
                         .WithMany("Transacoes")
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
-
-                    b.Navigation("Categoria");
-
-                    b.Navigation("User");
-                });
-
-            modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.Categoria", b =>
-                {
-                    b.Navigation("Transacoes");
                 });
 
             modelBuilder.Entity("ControleGastos.ControleGastos.Business.Models.User", b =>
